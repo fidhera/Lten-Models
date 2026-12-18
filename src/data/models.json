@@ -1,0 +1,164 @@
+[
+  {
+    "id": "deepseek-v3-free",
+    "name": "DeepSeek V3 (Free)",
+    "provider": "OpenRouter",
+    "modelId": "deepseek/deepseek-chat:free",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "description": "High-capability general and coding model served via OpenRouter's free tier. Strong reasoning and multi-file code generation.",
+    "contextWindow": "128K",
+    "priceLabel": "Free API",
+    "status": "Healthy",
+    "tags": ["Free API", "Coding"],
+    "bestFor": "Default daily driver in Cline/9Router for refactoring, TypeScript/React work, and general coding without burning paid credits.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "deepseek/deepseek-chat:free"
+    }
+  },
+  {
+    "id": "deepseek-r1-free",
+    "name": "DeepSeek R1",
+    "provider": "DeepSeek",
+    "modelId": "deepseek-reasoner",
+    "baseUrl": "https://api.deepseek.com/v1",
+    "description": "Dedicated chain-of-thought reasoning model optimized for complex architecture, debugging, and mathematical logic.",
+    "contextWindow": "64K",
+    "priceLabel": "Cheap",
+    "status": "Healthy",
+    "tags": ["Coding"],
+    "bestFor": "Hard debugging sessions, algorithm design, and planning phases before handing off implementation.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-reasoner"
+    }
+  },
+  {
+    "id": "gemini-2-5-flash",
+    "name": "Gemini 2.5 Flash",
+    "provider": "Google Gemini",
+    "modelId": "gemini-2.5-flash",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "description": "Ultra-low-latency multimodal model with massive context window, great for reading large codebases and screenshots.",
+    "contextWindow": "1M",
+    "priceLabel": "Free API / Cheap",
+    "status": "Healthy",
+    "tags": ["Free API", "Vision", "Fast"],
+    "bestFor": "UI-to-code from screenshots, analyzing long logs, and fast iteration in Cline.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "model": "gemini-2.5-flash"
+    }
+  },
+  {
+    "id": "llama-3-3-70b-groq",
+    "name": "Llama 3.3 70B Versatile",
+    "provider": "Groq",
+    "modelId": "llama-3.3-70b-versatile",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "description": "Blazingly fast inference on Groq LPU hardware. Ideal when response speed matters more than deep multi-step planning.",
+    "contextWindow": "128K",
+    "priceLabel": "Free API",
+    "status": "Healthy",
+    "tags": ["Free API", "Fast", "Coding"],
+    "bestFor": "Quick inline edits, commit message generation, and rapid Q&A in 9Router.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "model": "llama-3.3-70b-versatile"
+    }
+  },
+  {
+    "id": "qwen-2-5-coder-32b",
+    "name": "Qwen 2.5 Coder 32B",
+    "provider": "OpenRouter",
+    "modelId": "qwen/qwen-2.5-coder-32b-instruct:free",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "description": "Specialized open-weights coding model tuned for clean syntax, unit tests, and multi-language repository tasks.",
+    "contextWindow": "32K",
+    "priceLabel": "Free API",
+    "status": "Limited",
+    "tags": ["Free API", "Coding"],
+    "bestFor": "Focused single-file edits, writing unit tests, and boilerplate generation when DeepSeek free tier is rate-limited.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "qwen/qwen-2.5-coder-32b-instruct:free"
+    }
+  },
+  {
+    "id": "llama-3-2-90b-vision",
+    "name": "Llama 3.2 90B Vision",
+    "provider": "Groq",
+    "modelId": "llama-3.2-90b-vision-preview",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "description": "Fast multimodal model capable of inspecting UI mockups, error screenshots, and architecture diagrams.",
+    "contextWindow": "128K",
+    "priceLabel": "Free API",
+    "status": "Limited",
+    "tags": ["Free API", "Vision", "Fast"],
+    "bestFor": "Rapid visual QA and extracting text/layout structure from design references.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "model": "llama-3.2-90b-vision-preview"
+    }
+  },
+  {
+    "id": "dolphin-mistral-24b-venice",
+    "name": "Dolphin Mistral 24B Venice",
+    "provider": "OpenRouter",
+    "modelId": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "description": "Uncensored instruction-tuned model designed for unfiltered creative writing, red-teaming, and security research.",
+    "contextWindow": "32K",
+    "priceLabel": "Free API",
+    "status": "Healthy",
+    "tags": ["Free API", "Uncensored"],
+    "bestFor": "Security testing prompts, unfiltered brainstorming, and tasks where standard safety refusals block legitimate work.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free"
+    }
+  },
+  {
+    "id": "hermes-3-llama-405b",
+    "name": "Hermes 3 Llama 3.1 405B",
+    "provider": "OpenRouter",
+    "modelId": "nousresearch/hermes-3-llama-3.1-405b",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "description": "Large-scale uncensored flagship model with strong roleplay, agentic tool-calling, and complex instruction adherence.",
+    "contextWindow": "128K",
+    "priceLabel": "Paid",
+    "status": "Healthy",
+    "tags": ["Coding", "Uncensored"],
+    "bestFor": "Complex agentic workflows or red-team analysis requiring 405B-class reasoning without heavy guardrails.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "nousresearch/hermes-3-llama-3.1-405b"
+    }
+  },
+  {
+    "id": "gemini-2-0-flash-lite",
+    "name": "Gemini 2.0 Flash-Lite",
+    "provider": "Google Gemini",
+    "modelId": "gemini-2.0-flash-lite",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "description": "Lightweight, cost-efficient Gemini variant built for high-throughput classification, summarization, and simple tasks.",
+    "contextWindow": "1M",
+    "priceLabel": "Cheap",
+    "status": "Down",
+    "tags": ["Fast", "Vision"],
+    "bestFor": "High-volume background jobs or batch file summarization when latency and cost are primary constraints.",
+    "jsonConfig": {
+      "provider": "openai-compatible",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "model": "gemini-2.0-flash-lite"
+    }
+  }
+]
